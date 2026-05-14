@@ -7,6 +7,8 @@ Ollama runs on **your server** — clients just call your API.
 
 ---
 
+Before starting, unzip the file "node_modules" in SecureBank_Chatbot >  chatbot_frontend
+
 ## Your Server Setup
 
 ```bash
